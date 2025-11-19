@@ -1,0 +1,1 @@
+# indt-angular-rastreabilidade-qrcode
