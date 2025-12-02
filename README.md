@@ -47,3 +47,6 @@ O que se busca com o sistema é saber:
     - Pode excluir itens
     - Pode gerar QR novamente
     - Autenticação
+
+## Trello
+[Link do backlog] (https://trello.com/b/G2Fupgqm/meu-quadro-do-trello)
