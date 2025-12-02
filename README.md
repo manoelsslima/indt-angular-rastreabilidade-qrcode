@@ -49,4 +49,4 @@ O que se busca com o sistema é saber:
     - Autenticação
 
 ## Trello
-[Link do backlog] (https://trello.com/b/G2Fupgqm/meu-quadro-do-trello)
+[Link do backlog](https://trello.com/b/G2Fupgqm/meu-quadro-do-trello)
